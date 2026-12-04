@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="فروش شمش یک‌کیلویی مس و آلومینیوم در کرج؛ برای اطلاع از قیمت روز و سفارش تماس بگیرید.">
+  <title>شمش مس و آلومینیوم دهقان کهن</title>
+
+  <style>
+    :root {
+      --dark: #18221d;
+      --green: #315b43;
+      --gold: #d6a84f;
+      --cream: #f7f5ef;
+      --text: #26312a;
+      --muted: #68736b;
+      --white: #fff;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.9;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--dark);
+      color: var(--white);
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      color: #e2e7e2;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      padding: 80px 0;
+      color: var(--white);
+      background:
+        radial-gradient(ellipse at top left, #48694f 0%, transparent 55%),
+        linear-gradient(135deg, #18221d, #304b38);
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .eyebrow {
+      color: #e5c77f;
+      font-weight: bold;
+    }
+
+    h1 {
+      margin: 12px 0;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.4;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #e3e9e3;
+      font-size: 1.05rem;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 9px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .button-primary {
+      background: var(--gold);
+      color: #201d15;
+    }
+
+    .button-primary:hover {
+      background: #e6bd6c;
+      transform: translateY(-2px);
+    }
+
+    .button-outline {
+      border: 1px solid #d7e0d8;
+      color: white;
+    }
+
+    .button-outline:hover {
+      background: #ffffff18;
+    }
+
+    section {
+      padding: 64px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 28px;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      color: var(--dark);
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      padding: 26px;
+      border: 1px solid #e9e6dc;
+      border-radius: 16px;
+      background: var(--white);
+      box-shadow: 0 8px 25px #1b2b1d0a;
+    }
+
+    .product-icon {
+      font-size: 2rem;
+    }
+
+    .card h3 {
+      margin: 8px 0;
+      color: var(--dark);
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    .weight {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 20px;
+      background: #f3f0e6;
+      font-size: 0.9rem;
+    }
+
+    .card .button {
+      margin-top: 15px;
+      background: var(--green);
+      color: white;
+    }
+
+    .card .button:hover {
+      background: #244632;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .info-item {
+      padding: 22px;
+      border-radius: 12px;
+      background: #ebece4;
+    }
+
+    .info-item strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--green);
+    }
+
+    .contact-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+      padding: 32px;
+      border-radius: 18px;
+      color: white;
+      background: var(--dark);
+    }
+
+    .contact-box h2 {
+      margin: 0 0 8px;
+    }
+
+    .contact-box p {
+      margin: 0;
+      color: #d7dfd8;
+    }
+
+    footer {
+      padding: 22px 0;
+      color: #d7dfd8;
+      background: #111914;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        padding: 16px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        gap: 16px;
+        font-size: 0.92rem;
+      }
+
+      .hero {
+        padding: 58px 0;
+      }
+
+      .products,
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-box {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#">دهقان کهن</a>
+      <div class="nav-links">
+        <a href="#products">محصولات</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">تماس با ما</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="eyebrow">فروش شمش در کرج</span>
+        <h1>شمش مس و آلومینیوم دهقان کهن</h1>
+        <p>
+          برای اطلاع از قیمت روز و ثبت سفارش شمش مس یا آلومینیوم،
+          با ما تماس بگیرید یا در واتساپ پیام بفرستید.
+        </p>
+        <div class="buttons">
+          <a class="button button-primary" href="#products">مشاهده محصولات</a>
+          <a class="button button-outline" href="tel:+989304075670">تماس تلفنی</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="container">
+        <div class="section-heading">
+          <h2>محصولات</h2>
+          <p>وزن هر شمش: ۱ کیلوگرم — برای قیمت و مشخصات فنی پیام دهید.</p>
+        </div>
+
+        <div class="products">
+          <article class="card">
+            <div class="product-icon" aria-hidden="true">🟠</div>
+            <h3>شمش مس</h3>
+            <p>شمش مس یک‌کیلویی؛ قیمت روز و مشخصات را استعلام بگیرید.</p>
+            <span class="weight">وزن: ۱ کیلوگرم</span><br>
+            <a class="button" href="https://wa.me/989304075670">استعلام قیمت و سفارش</a>
+          </article>
+
+          <article class="card">
+            <div class="product-icon" aria-hidden="true">◻️</div>
+            <h3>شمش آلومینیوم</h3>
+            <p>شمش آلومینیوم یک‌کیلویی؛ قیمت روز و مشخصات را استعلام بگیرید.</p>
+            <span class="weight">وزن: ۱ کیلوگرم</span><br>
+            <a class="button" href="https://wa.me/989304075670">استعلام قیمت و سفارش</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2>اطلاعات فروشگاه</h2>
+          <p>برای هماهنگی سفارش و دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-item">
+            <strong>محل انبار</strong>
+            کرج
+          </div>
+          <div class="info-item">
+            <strong>وزن شمش‌ها</strong>
+            ۱ کیلوگرم
+          </div>
+          <div class="info-item">
+            <strong>استعلام قیمت</strong>
+            تماس تلفنی یا پیام در واتساپ
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2>تماس با دهقان کهن</h2>
+            <p>شماره تماس:
+              <a href="tel:+989304075670" dir="ltr">09304075670</a>
+            </p>
+          </div>
+          <div class="buttons">
+            <a class="button button-primary" href="tel:+989304075670">تماس بگیرید</a>
+            <a class="button button-outline" href="https://wa.me/989304075670">پیام در واتساپ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© شمش مس و آلومینیوم دهقان کهن</div>
+  </footer>
+</body>
+</html>
